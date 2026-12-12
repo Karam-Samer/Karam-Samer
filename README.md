@@ -24,12 +24,16 @@ I build web apps with **Angular + TypeScript** on the front end and **PHP / Lara
 
 ### Selected projects
 
-| | |
-|---|---|
-| [**Portfolio site**](https://karamsamer.me) | Angular standalone + Signals, SCSS, Bootstrap 5, prerendered (SSG) for SEO |
-| [**SemiCode-L10N**](https://github.com/Karam-Samer/SemiCode-L10N) | Landing page for a localization agency: animations, typed headline, client carousel |
-| [**SemiCode-Nike**](https://github.com/Karam-Samer/SemiCode-Nike) | E-commerce landing page: color-changing carousel, wishlist, shopping cart |
-| [**SemiCode-KAFFA**](https://github.com/Karam-Samer/SemiCode-KAFFA) | Landing page with a dark mode toggle |
+<table>
+  <tr>
+    <td width="50%"><a href="https://karamsamer.me"><img src="assets/project-portfolio.svg" alt="Portfolio site" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-L10N"><img src="assets/project-l10n.svg" alt="SemiCode-L10N" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-Nike"><img src="assets/project-nike.svg" alt="SemiCode-Nike" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-KAFFA"><img src="assets/project-kaffa.svg" alt="SemiCode-KAFFA" width="100%" /></a></td>
+  </tr>
+</table>
 
 More (client, team and ML projects) on [karamsamer.me](https://karamsamer.me).
 
