@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Karam Samer, Full-stack Developer">
+  <defs>
+    <radialGradient id="g" cx="85%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#fb923c" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a3a3a8" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#111113"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#a3a3a8" stroke-opacity=".2"/>
+  <text x="70" y="88" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="18" letter-spacing="3" fill="#fb923c">&lt;FULL-STACK DEVELOPER /&gt;</text>
+  <text x="70" y="172" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="88" font-weight="700" fill="#f2f2f0">Karam Samer<tspan fill="#fb923c">.</tspan></text>
+  <text x="72" y="222" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="21" fill="#a3a3a8">Angular · TypeScript · Laravel · MySQL · Python / ML</text>
+  <text x="72" y="252" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="16" fill="#a3a3a8" fill-opacity=".7">Cairo, Egypt</text>
+  <rect x="70" y="276" width="64" height="4" rx="2" fill="#fb923c"/>
+</svg>
