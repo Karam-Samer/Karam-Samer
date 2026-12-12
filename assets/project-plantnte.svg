@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="170" viewBox="0 0 580 170" role="img" aria-label="Plantnte">
+  <rect x=".5" y=".5" width="579" height="169" rx="14" fill="#161619" stroke="#a3a3a8" stroke-opacity=".22"/>
+  <rect x="0" y="28" width="4" height="48" rx="2" fill="#fb923c"/>
+  <text x="28" y="40" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="14" fill="#fb923c">01</text>
+  <text x="552" y="40" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="18" fill="#fb923c">↗</text>
+  <text x="28" y="76" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#f2f2f0">Plantnte</text>
+  <text x="28" y="104" font-family="'DM Sans',system-ui,Arial,sans-serif" font-size="16" fill="#a3a3a8">Bilingual (AR / EN) responsive</text>
+  <text x="28" y="125" font-family="'DM Sans',system-ui,Arial,sans-serif" font-size="16" fill="#a3a3a8">corporate website, client project.</text>
+  <text x="28" y="152" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="13" fill="#fdba74">Angular · TypeScript · SCSS · EmailJS</text>
+</svg>

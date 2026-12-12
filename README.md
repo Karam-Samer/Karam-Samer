@@ -26,7 +26,7 @@ I build web apps with **Angular + TypeScript** on the front end and **PHP / Lara
 
 <table>
   <tr>
-    <td width="50%"><a href="https://karamsamer.me"><img src="assets/project-portfolio.svg" alt="Portfolio site" width="100%" /></a></td>
+    <td width="50%"><a href="https://plantnte.com"><img src="assets/project-plantnte.svg" alt="Plantnte" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-L10N"><img src="assets/project-l10n.svg" alt="SemiCode-L10N" width="100%" /></a></td>
   </tr>
   <tr>
@@ -39,20 +39,8 @@ More (client, team and ML projects) on [karamsamer.me](https://karamsamer.me).
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### Stack
+### Skills
 
-<p>
-  <img src="https://img.shields.io/badge/Angular-1d1d21?style=flat-square&logo=angular&logoColor=fb923c" alt="Angular" />
-  <img src="https://img.shields.io/badge/TypeScript-1d1d21?style=flat-square&logo=typescript&logoColor=fb923c" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-1d1d21?style=flat-square&logo=javascript&logoColor=fb923c" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SCSS-1d1d21?style=flat-square&logo=sass&logoColor=fb923c" alt="SCSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-1d1d21?style=flat-square&logo=bootstrap&logoColor=fb923c" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/PHP-1d1d21?style=flat-square&logo=php&logoColor=fb923c" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-1d1d21?style=flat-square&logo=laravel&logoColor=fb923c" alt="Laravel" />
-  <img src="https://img.shields.io/badge/MySQL-1d1d21?style=flat-square&logo=mysql&logoColor=fb923c" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Python-1d1d21?style=flat-square&logo=python&logoColor=fb923c" alt="Python" />
-  <img src="https://img.shields.io/badge/scikit--learn-1d1d21?style=flat-square&logo=scikitlearn&logoColor=fb923c" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Git-1d1d21?style=flat-square&logo=git&logoColor=fb923c" alt="Git" />
-</p>
+<img src="assets/skills.svg" alt="Skills: Frontend, Backend, ML and Data, Tools" width="100%" />
 
 Open to collaborating on Angular/Laravel full-stack and ML/data science projects.
