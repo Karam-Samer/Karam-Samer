@@ -26,12 +26,12 @@ I build web apps with **Angular + TypeScript** on the front end and **PHP / Lara
 
 <table>
   <tr>
-    <td width="50%"><a href="https://plantnte.com"><img src="assets/project-plantnte.svg" alt="Plantnte" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-L10N"><img src="assets/project-l10n.svg" alt="SemiCode-L10N" width="100%" /></a></td>
+    <td width="50%"><a href="https://plantnte.com"><img src="assets/project-plantnte.svg" alt="Plantnte — bilingual Arabic/English corporate website built with Angular, TypeScript and SCSS (client project)" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-L10N"><img src="assets/project-l10n.svg" alt="SemiCode-L10N — landing page for a localization agency with WOW.js and Owl Carousel" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-Nike"><img src="assets/project-nike.svg" alt="SemiCode-Nike" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-KAFFA"><img src="assets/project-kaffa.svg" alt="SemiCode-KAFFA" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-Nike"><img src="assets/project-nike.svg" alt="SemiCode-Nike — e-commerce landing page with a carousel, wishlist and shopping cart" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Karam-Samer/SemiCode-KAFFA"><img src="assets/project-kaffa.svg" alt="SemiCode-KAFFA — landing page with a dark mode toggle" width="100%" /></a></td>
   </tr>
 </table>
 
@@ -41,6 +41,6 @@ More (client, team and ML projects) on [karamsamer.me](https://karamsamer.me).
 
 ### Skills
 
-<img src="assets/skills.svg" alt="Skills: Frontend, Backend, ML and Data, Tools" width="100%" />
+<img src="assets/skills.svg" alt="Skills — Frontend: HTML, CSS, SCSS, Bootstrap 5, JavaScript, TypeScript, Angular. Backend: PHP, Laravel, Blade, REST APIs, MySQL. Databases: SQL, MySQL, Oracle SQL, PL/SQL. Tools: Git, GitHub, Postman, Google Search Console, SEO, C, C++. ML and Data: Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, XGBoost, Streamlit, Jupyter Notebook, Google Colab" width="100%" />
 
 Open to collaborating on Angular/Laravel full-stack and ML/data science projects.
