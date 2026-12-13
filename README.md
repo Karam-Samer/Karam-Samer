@@ -17,8 +17,7 @@ I build web apps with **Angular + TypeScript** on the front end and **PHP / Lara
 
 ### Now
 
-- **Building:** CineVerse, a full-stack Angular + Laravel movie app with SSR for better SEO
-- **Learning:** Laravel backend development, advanced SQL (window functions)
+I'm improving my skills by building projects.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
